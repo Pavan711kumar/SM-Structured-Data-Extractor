@@ -1,0 +1,12 @@
+Britannia Precision Instruments Ltd
+Invoice ID: BPI-2026-883
+Invoice Date: 2026-12-03
+Currency: GBP
+
+Items Supplied:
+1) Digital Torque Calibration Kit - Qty 2 - Unit £215.00 - Total £430.00
+2) Thermal Sensor Probe Pack - Qty 4 - Unit £45.00 - Total £180.00
+
+Goods Subtotal: £610.00
+Insured Courier Shipping: £20.00
+Total Payable: £630.00

@@ -1,0 +1,12 @@
+Nordic Data GmbH
+Rechnung / Invoice: ND-2026-519
+Datum / Date: 22-11-2026
+Currency: EUR
+
+Description                         Qty    Unit Price    Amount
+ETL Pipeline Connector License       3       400.00      1200.00
+Compliance Audit Add-on              1       250.00       250.00
+
+Net Subtotal: EUR 1,450.00
+VAT (19%): EUR 275.50
+Total Due: EUR 1,725.50

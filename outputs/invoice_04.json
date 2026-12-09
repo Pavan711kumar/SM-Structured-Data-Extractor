@@ -1,0 +1,27 @@
+{
+  "invoice_number": "TM-90412",
+  "name": "TECHMART HARDWARE SUPPLY",
+  "date": "2026-11-20",
+  "currency": "USD",
+  "amount": 771.12,
+  "items": [
+    {
+      "description": "USB-C Thunderbolt Dock",
+      "quantity": 2.0,
+      "unit_price": 189.5,
+      "line_total": 379.0
+    },
+    {
+      "description": "Mechanical Keyboard Keycap Set",
+      "quantity": 5.0,
+      "unit_price": 42.0,
+      "line_total": 210.0
+    },
+    {
+      "description": "Ergonomic Monitor Arm",
+      "quantity": 1.0,
+      "unit_price": 125.0,
+      "line_total": 125.0
+    }
+  ]
+}

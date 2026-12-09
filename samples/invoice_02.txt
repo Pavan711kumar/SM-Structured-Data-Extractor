@@ -1,0 +1,15 @@
+TAX INVOICE (ORIGINAL FOR RECIPIENT)
+Issued By: Deccan AI Solutions LLP
+GSTIN: 36AAACD1234F1Z5
+Invoice #: DCN/26-27/048
+Date: 14/11/2026
+Billed To: Kaveri FinTech Ltd
+
+Items:
+- Custom LLM Fine-Tuning Sprint (Qty 1 x Rs. 25000.00) = Rs. 25,000.00
+- Prompt Evaluation Harness Setup (Qty 2 x Rs. 7500.00) = Rs. 15,000.00
+
+Taxable Value: Rs. 40,000.00
+CGST (9%): Rs. 3,600.00
+SGST (9%): Rs. 3,600.00
+Grand Total Payable (INR): Rs. 47,200.00

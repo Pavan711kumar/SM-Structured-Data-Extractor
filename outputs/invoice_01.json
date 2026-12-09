@@ -1,0 +1,27 @@
+{
+  "invoice_number": "INV-2026-101",
+  "name": "Nimbus Cloud Services Inc.",
+  "date": "2026-11-05",
+  "currency": "USD",
+  "amount": 365.0,
+  "items": [
+    {
+      "description": "GPU Compute Cluster (A100 x 40 hrs)",
+      "quantity": 40.0,
+      "unit_price": 3.5,
+      "line_total": 140.0
+    },
+    {
+      "description": "Managed Vector Storage (500 GB)",
+      "quantity": 1.0,
+      "unit_price": 75.0,
+      "line_total": 75.0
+    },
+    {
+      "description": "Dedicated Support Retainer",
+      "quantity": 1.0,
+      "unit_price": 150.0,
+      "line_total": 150.0
+    }
+  ]
+}

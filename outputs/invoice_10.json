@@ -1,0 +1,21 @@
+{
+  "invoice_number": "SSP-2026-991",
+  "name": "Summit Security Partners",
+  "date": "2026-12-06",
+  "currency": "USD",
+  "amount": 3300.0,
+  "items": [
+    {
+      "description": "External Penetration Test",
+      "quantity": 1.0,
+      "unit_price": 2400.0,
+      "line_total": 2400.0
+    },
+    {
+      "description": "Cloud IAM Policy Review",
+      "quantity": 6.0,
+      "unit_price": 150.0,
+      "line_total": 900.0
+    }
+  ]
+}

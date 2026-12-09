@@ -1,0 +1,21 @@
+{
+  "invoice_number": "ALA-7721",
+  "name": "APEX LEARNING ACADEMY",
+  "date": "2026-11-28",
+  "currency": "USD",
+  "amount": 2300.0,
+  "items": [
+    {
+      "description": "Generative AI Engineering Bootcamp (10 seats)",
+      "quantity": 10.0,
+      "unit_price": 199.0,
+      "line_total": 1990.0
+    },
+    {
+      "description": "Capstone Evaluation Lab Access",
+      "quantity": 1.0,
+      "unit_price": 310.0,
+      "line_total": 310.0
+    }
+  ]
+}

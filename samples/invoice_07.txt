@@ -1,0 +1,11 @@
+APEX LEARNING ACADEMY
+Invoice Ref: ALA-7721
+Issued: 2026-11-28
+
+Participant Organization: BluePeak Labs
+Program Details:
+- Generative AI Engineering Bootcamp (10 seats) | Qty: 10 | Unit Cost: $199.00 | Line Total: $1,990.00
+- Capstone Evaluation Lab Access (Qty: 1, Unit Cost: $310.00) | Line Total: $310.00
+
+Total Payable: $2,300.00 USD
+Payment Terms: Net 30

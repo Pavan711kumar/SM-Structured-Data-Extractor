@@ -1,0 +1,21 @@
+{
+  "invoice_number": "ND-2026-519",
+  "name": "Nordic Data GmbH",
+  "date": "2026-11-22",
+  "currency": "EUR",
+  "amount": 1725.5,
+  "items": [
+    {
+      "description": "ETL Pipeline Connector License",
+      "quantity": 3.0,
+      "unit_price": 400.0,
+      "line_total": 1200.0
+    },
+    {
+      "description": "Compliance Audit Add-on",
+      "quantity": 1.0,
+      "unit_price": 250.0,
+      "line_total": 250.0
+    }
+  ]
+}

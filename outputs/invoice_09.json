@@ -1,0 +1,21 @@
+{
+  "invoice_number": "BPI-2026-883",
+  "name": "Britannia Precision Instruments Ltd",
+  "date": "2026-12-03",
+  "currency": "GBP",
+  "amount": 630.0,
+  "items": [
+    {
+      "description": "Digital Torque Calibration Kit",
+      "quantity": 2.0,
+      "unit_price": 215.0,
+      "line_total": 430.0
+    },
+    {
+      "description": "Thermal Sensor Probe Pack",
+      "quantity": 4.0,
+      "unit_price": 45.0,
+      "line_total": 180.0
+    }
+  ]
+}

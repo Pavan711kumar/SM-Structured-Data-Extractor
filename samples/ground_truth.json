@@ -1,0 +1,230 @@
+{
+  "invoice_01.txt": {
+    "invoice_number": "INV-2026-101",
+    "name": "Nimbus Cloud Services Inc.",
+    "date": "2026-11-05",
+    "currency": "USD",
+    "amount": 365.0,
+    "items": [
+      {
+        "description": "GPU Compute Cluster (A100 x 40 hrs)",
+        "quantity": 40.0,
+        "unit_price": 3.5,
+        "line_total": 140.0
+      },
+      {
+        "description": "Managed Vector Storage (500 GB)",
+        "quantity": 1.0,
+        "unit_price": 75.0,
+        "line_total": 75.0
+      },
+      {
+        "description": "Dedicated Support Retainer",
+        "quantity": 1.0,
+        "unit_price": 150.0,
+        "line_total": 150.0
+      }
+    ]
+  },
+  "invoice_02.txt": {
+    "invoice_number": "DCN/26-27/048",
+    "name": "Deccan AI Solutions LLP",
+    "date": "2026-11-14",
+    "currency": "INR",
+    "amount": 47200.0,
+    "items": [
+      {
+        "description": "Custom LLM Fine-Tuning Sprint",
+        "quantity": 1.0,
+        "unit_price": 25000.0,
+        "line_total": 25000.0
+      },
+      {
+        "description": "Prompt Evaluation Harness Setup",
+        "quantity": 2.0,
+        "unit_price": 7500.0,
+        "line_total": 15000.0
+      }
+    ]
+  },
+  "invoice_03.txt": {
+    "invoice_number": "FL-884",
+    "name": "PixelCraft Studio",
+    "date": "2026-11-18",
+    "currency": "USD",
+    "amount": 700.0,
+    "items": [
+      {
+        "description": "Landing Page Wireframes",
+        "quantity": 8.0,
+        "unit_price": 65.0,
+        "line_total": 520.0
+      },
+      {
+        "description": "Design System Component Audit",
+        "quantity": 4.0,
+        "unit_price": 65.0,
+        "line_total": 260.0
+      }
+    ]
+  },
+  "invoice_04.txt": {
+    "invoice_number": "TM-90412",
+    "name": "TechMart Hardware Supply",
+    "date": "2026-11-20",
+    "currency": "USD",
+    "amount": 771.12,
+    "items": [
+      {
+        "description": "USB-C Thunderbolt Dock",
+        "quantity": 2.0,
+        "unit_price": 189.5,
+        "line_total": 379.0
+      },
+      {
+        "description": "Mechanical Keyboard Keycap Set",
+        "quantity": 5.0,
+        "unit_price": 42.0,
+        "line_total": 210.0
+      },
+      {
+        "description": "Ergonomic Monitor Arm",
+        "quantity": 1.0,
+        "unit_price": 125.0,
+        "line_total": 125.0
+      }
+    ]
+  },
+  "invoice_05.txt": {
+    "invoice_number": "ND-2026-519",
+    "name": "Nordic Data GmbH",
+    "date": "2026-11-22",
+    "currency": "EUR",
+    "amount": 1725.5,
+    "items": [
+      {
+        "description": "ETL Pipeline Connector License",
+        "quantity": 3.0,
+        "unit_price": 400.0,
+        "line_total": 1200.0
+      },
+      {
+        "description": "Compliance Audit Add-on",
+        "quantity": 1.0,
+        "unit_price": 250.0,
+        "line_total": 250.0
+      }
+    ]
+  },
+  "invoice_06.txt": {
+    "invoice_number": "MFT-202611-09",
+    "name": "Metro Fiber Telecom",
+    "date": "2026-11-25",
+    "currency": "USD",
+    "amount": 180.5,
+    "items": [
+      {
+        "description": "Business Fiber 1 Gbps Plan",
+        "quantity": 1.0,
+        "unit_price": 149.0,
+        "line_total": 149.0
+      },
+      {
+        "description": "Static IPv4 Block /29",
+        "quantity": 1.0,
+        "unit_price": 25.0,
+        "line_total": 25.0
+      }
+    ]
+  },
+  "invoice_07.txt": {
+    "invoice_number": "ALA-7721",
+    "name": "Apex Learning Academy",
+    "date": "2026-11-28",
+    "currency": "USD",
+    "amount": 2300.0,
+    "items": [
+      {
+        "description": "Generative AI Engineering Bootcamp (10 seats)",
+        "quantity": 10.0,
+        "unit_price": 199.0,
+        "line_total": 1990.0
+      },
+      {
+        "description": "Capstone Evaluation Lab Access",
+        "quantity": 1.0,
+        "unit_price": 310.0,
+        "line_total": 310.0
+      }
+    ]
+  },
+  "invoice_08.txt": {
+    "invoice_number": "GLC-3308",
+    "name": "Greenleaf Office Catering",
+    "date": "2026-12-01",
+    "currency": "USD",
+    "amount": 437.0,
+    "items": [
+      {
+        "description": "Executive Lunch Box",
+        "quantity": 15.0,
+        "unit_price": 18.0,
+        "line_total": 270.0
+      },
+      {
+        "description": "Cold Brew Coffee Carafe",
+        "quantity": 3.0,
+        "unit_price": 24.0,
+        "line_total": 72.0
+      },
+      {
+        "description": "Assorted Pastry Platter",
+        "quantity": 2.0,
+        "unit_price": 35.0,
+        "line_total": 70.0
+      }
+    ]
+  },
+  "invoice_09.txt": {
+    "invoice_number": "BPI-2026-883",
+    "name": "Britannia Precision Instruments Ltd",
+    "date": "2026-12-03",
+    "currency": "GBP",
+    "amount": 630.0,
+    "items": [
+      {
+        "description": "Digital Torque Calibration Kit",
+        "quantity": 2.0,
+        "unit_price": 215.0,
+        "line_total": 430.0
+      },
+      {
+        "description": "Thermal Sensor Probe Pack",
+        "quantity": 4.0,
+        "unit_price": 45.0,
+        "line_total": 180.0
+      }
+    ]
+  },
+  "invoice_10.txt": {
+    "invoice_number": "SSP-2026-991",
+    "name": "Summit Security Partners",
+    "date": "2026-12-06",
+    "currency": "USD",
+    "amount": 3300.0,
+    "items": [
+      {
+        "description": "External Penetration Test",
+        "quantity": 1.0,
+        "unit_price": 2400.0,
+        "line_total": 2400.0
+      },
+      {
+        "description": "Cloud IAM Policy Review",
+        "quantity": 6.0,
+        "unit_price": 150.0,
+        "line_total": 900.0
+      }
+    ]
+  }
+}

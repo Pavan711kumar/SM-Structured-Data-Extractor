@@ -1,0 +1,21 @@
+{
+  "invoice_number": "FL-884",
+  "name": "PixelCraft Studio",
+  "date": "2026-11-18",
+  "currency": "USD",
+  "amount": 700.0,
+  "items": [
+    {
+      "description": "Landing Page Wireframes",
+      "quantity": 8.0,
+      "unit_price": 65.0,
+      "line_total": 520.0
+    },
+    {
+      "description": "Design System Component Audit",
+      "quantity": 4.0,
+      "unit_price": 65.0,
+      "line_total": 260.0
+    }
+  ]
+}

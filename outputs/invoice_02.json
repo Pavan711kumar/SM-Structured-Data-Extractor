@@ -1,0 +1,21 @@
+{
+  "invoice_number": "DCN/26-27/048",
+  "name": "Deccan AI Solutions LLP",
+  "date": "2026-11-14",
+  "currency": "INR",
+  "amount": 47200.0,
+  "items": [
+    {
+      "description": "Custom LLM Fine-Tuning Sprint",
+      "quantity": 1.0,
+      "unit_price": 25000.0,
+      "line_total": 25000.0
+    },
+    {
+      "description": "Prompt Evaluation Harness Setup",
+      "quantity": 2.0,
+      "unit_price": 7500.0,
+      "line_total": 15000.0
+    }
+  ]
+}

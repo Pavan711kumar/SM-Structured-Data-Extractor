@@ -1,0 +1,16 @@
+METRO FIBER TELECOM
+Monthly Statement & Invoice
+Account: 88102-99 | Invoice Number: MFT-202611-09
+Billing Date: November 25, 2026
+
+Account Summary:
+Previous Balance: $120.00
+Payments Received: -$120.00
+Balance Forward: $0.00
+
+Current Billing Period Charges:
+1. Business Fiber 1 Gbps Plan (Qty: 1, Rate: $149.00) - $149.00
+2. Static IPv4 Block /29 (Qty: 1, Rate: $25.00) - $25.00
+
+Regulatory Surcharge: $6.50
+Total Amount Due (USD): $180.50

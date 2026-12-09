@@ -1,0 +1,16 @@
+INVOICE
+Vendor: Nimbus Cloud Services Inc.
+Invoice No: INV-2026-101
+Issue Date: 2026-11-05
+Currency: USD
+
+Bill To: Orion Analytics Pvt Ltd
+
+Line Items:
+1. GPU Compute Cluster (A100 x 40 hrs) | Qty: 40 | Unit Price: $3.50 | Line Total: $140.00
+2. Managed Vector Storage (500 GB)     | Qty: 1  | Unit Price: $75.00 | Line Total: $75.00
+3. Dedicated Support Retainer          | Qty: 1  | Unit Price: $150.00 | Line Total: $150.00
+
+Subtotal: $365.00
+Tax (0%): $0.00
+Total Amount Due: $365.00

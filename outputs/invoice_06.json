@@ -1,0 +1,21 @@
+{
+  "invoice_number": "MFT-202611-09",
+  "name": "METRO FIBER TELECOM",
+  "date": "2026-11-25",
+  "currency": "USD",
+  "amount": 180.5,
+  "items": [
+    {
+      "description": "Business Fiber 1 Gbps Plan",
+      "quantity": 1.0,
+      "unit_price": 149.0,
+      "line_total": 149.0
+    },
+    {
+      "description": "Static IPv4 Block /29",
+      "quantity": 1.0,
+      "unit_price": 25.0,
+      "line_total": 25.0
+    }
+  ]
+}

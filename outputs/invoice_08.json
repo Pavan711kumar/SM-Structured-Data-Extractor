@@ -1,0 +1,27 @@
+{
+  "invoice_number": "GLC-3308",
+  "name": "GREENLEAF OFFICE CATERING",
+  "date": "2026-12-01",
+  "currency": "USD",
+  "amount": 437.0,
+  "items": [
+    {
+      "description": "Executive Lunch Box",
+      "quantity": 15.0,
+      "unit_price": 18.0,
+      "line_total": 270.0
+    },
+    {
+      "description": "Cold Brew Coffee Carafe",
+      "quantity": 3.0,
+      "unit_price": 24.0,
+      "line_total": 72.0
+    },
+    {
+      "description": "Assorted Pastry Platter",
+      "quantity": 2.0,
+      "unit_price": 35.0,
+      "line_total": 70.0
+    }
+  ]
+}

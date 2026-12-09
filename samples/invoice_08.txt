@@ -1,0 +1,13 @@
+--- OCR SCANNED DOCUMENT ---
+MERCHANT: GREENLEAF OFFICE CATERING
+INV NO: GLC-3308 | DATE: 01 Dec 2026 | CURR: USD
+==================================================
+ITEM                      | QTY | RATE  | TOTAL
+Executive Lunch Box       | 15  | 18.00 | 270.00
+Cold Brew Coffee Carafe   | 3   | 24.00 | 72.00
+Assorted Pastry Platter   | 2   | 35.00 | 70.00
+==================================================
+SUBTOTAL: 412.00
+DELIVERY FEE: 25.00
+GRAND TOTAL: $437.00
+--- END OF SCAN ---
